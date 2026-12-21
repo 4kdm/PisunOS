@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+if command -v fastfetch >/dev/null 2>&1; then
+  exec fastfetch --logo none
+fi
+echo "PisunOS $(uname -r) on $(uname -m)"

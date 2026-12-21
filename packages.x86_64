@@ -1,0 +1,46 @@
+# --- base system ---
+base
+linux
+linux-firmware
+intel-ucode
+amd-ucode
+# --- KDE Plasma desktop ---
+plasma-desktop
+plasma-workspace
+plasma-pa
+plasma-nm
+powerdevil
+kscreen
+bluedevil
+plasma-systemmonitor
+sddm
+sddm-kcm
+xorg-server
+xorg-xwayland
+# --- apps ---
+konsole
+dolphin
+kate
+ark
+gwenview
+okular
+spectacle
+firefox
+# --- audio ---
+pipewire
+pipewire-pulse
+wireplumber
+# --- network / fonts / tools ---
+networkmanager
+noto-fonts
+ttf-dejavu
+sudo
+nano
+vim
+git
+curl
+wget
+htop
+fastfetch
+man-db
+bash-completion
